@@ -1,0 +1,124 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paul Bartolome - Personal Dashboard</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#121212;
+    color:white;
+    text-align:center;
+    margin:0;
+}
+
+header{
+    background:#1f1f1f;
+    padding:30px;
+}
+
+.card{
+    background:#222;
+    margin:20px auto;
+    padding:20px;
+    width:80%;
+    max-width:700px;
+    border-radius:15px;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    margin:5px;
+    font-size:16px;
+}
+
+footer{
+    margin-top:30px;
+    padding:15px;
+    background:#1f1f1f;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Paul Bartolome</h1>
+    <p>ICT Website Project</p>
+</header>
+
+<div class="card">
+    <h2>About Me</h2>
+    <p>Hello! My name is Paul Bartolome. I enjoy gaming, technology, music, and learning new things.</p>
+</div>
+
+<div class="card">
+    <h2>My Interests</h2>
+    <p>🎮 Gaming</p>
+    <p>💻 Technology</p>
+    <p>🎵 Music</p>
+    <p>📚 Learning</p>
+</div>
+
+<div class="card">
+    <h2>Interactive Section</h2>
+
+    <button onclick="changeColor()">Change Theme</button>
+    <button onclick="showQuote()">Random Quote</button>
+
+    <p id="quote">Click the button for a quote.</p>
+
+    <h3>Visitor Counter</h3>
+    <button onclick="countClicks()">Click Me</button>
+    <p id="counter">0 clicks</p>
+</div>
+
+<footer>
+    Created and Designed by Paul Bartolome
+</footer>
+
+<script>
+let clicks = 0;
+
+function countClicks(){
+    clicks++;
+    document.getElementById("counter").innerText =
+    clicks + " clicks";
+}
+
+function changeColor(){
+    const colors = [
+        "#121212",
+        "#1a1a40",
+        "#003049",
+        "#264653",
+        "#2b2d42"
+    ];
+
+    document.body.style.background =
+    colors[Math.floor(Math.random()*colors.length)];
+}
+
+function showQuote(){
+    const quotes = [
+        "Success comes from consistency.",
+        "Small progress is still progress.",
+        "Learning never stops.",
+        "Practice creates confidence.",
+        "Stay curious and keep improving."
+    ];
+
+    document.getElementById("quote").innerText =
+    quotes[Math.floor(Math.random()*quotes.length)];
+}
+</script>
+
+</body>
+</html>
+```
